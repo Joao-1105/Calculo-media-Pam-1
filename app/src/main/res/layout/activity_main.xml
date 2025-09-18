@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/nome1"
+        android:layout_width="92dp"
+        android:layout_height="64dp"
+        android:layout_marginStart="50dp"
+        android:layout_marginTop="50dp"
+        android:background="@color/gray"
+        android:gravity="center"
+        android:hint="Nota 1"
+        android:inputType="number"
+        android:maxLength="2"
+        android:padding="20dp"
+        android:text=""
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+
+        />
+
+    <EditText
+
+        android:id="@+id/nome2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:background="@color/gray"
+        android:gravity="center"
+        android:hint="Nota 2"
+        android:inputType="number"
+        android:maxLength="2"
+        android:padding="20dp"
+        android:text=""
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_goneMarginTop="50dp"
+        android:layout_marginEnd="50dp"
+
+        />
+
+    <EditText
+
+        android:id="@+id/nome4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="164dp"
+        android:layout_marginEnd="48dp"
+        android:background="@color/gray"
+        android:gravity="center"
+        android:hint="Nota 4"
+        android:inputType="number"
+        android:maxLength="2"
+        android:padding="20dp"
+        android:text=""
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_goneMarginTop="50dp"
+
+        />
+
+    <EditText
+
+        android:id="@+id/numeroDeFaltas"
+        android:layout_width="170dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="304dp"
+        android:background="@color/gray"
+        android:gravity="center"
+        android:hint="Numero de faltas"
+        android:inputType="number"
+        android:maxLength="2"
+        android:padding="20dp"
+        android:text=""
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+
+        app:layout_goneMarginTop="50dp" />
+
+    <EditText
+
+        android:id="@+id/nome3"
+        android:layout_width="92dp"
+        android:layout_height="64dp"
+        android:layout_marginStart="50dp"
+        android:layout_marginTop="50dp"
+        android:background="@color/gray"
+        android:gravity="center"
+        android:hint="Nota 3"
+        android:inputType="number"
+        android:maxLength="2"
+        android:padding="20dp"
+        android:text=""
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/nome1" />
+
+
+    <Button
+        android:id="@+id/btn_calcular"
+        android:layout_width="match_parent"
+        android:layout_below="@id/numeroDeFaltas"
+        android:backgroundTint="@color/gray"
+        android:layout.height="wrap_content"
+        android:padding="20dp"
+        android:text="calcular"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEnd0f="parent"
+        app:layout_constraintStart_toStartOf="parent"
+
+        tools:layout_editor_absoluteY="418dp"  android:layout_height="50dp"
+        tools:ignore="MissingConstraints" />
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
